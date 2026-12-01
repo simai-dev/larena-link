@@ -156,7 +156,8 @@
     "src/Contracts/PublicLinkDryRunRuntimeReportSource.php",
     "src/Http/Controllers/Public/PublicLinkRuntimeResolveController.php",
     "tests/Unit/PublicLinkRuntimeResolveControllerContractTest.php",
-    "scripts/check-delivery-manifest.php"
+    "scripts/check-delivery-manifest.php",
+    ".github/workflows/larena-package-ci.yml"
   ],
   "forbidden_files": [
     "src/*",

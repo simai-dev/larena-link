@@ -76,7 +76,8 @@
     "src/Contracts/PublicLinkDryRunRuntimeReportSource.php",
     "src/Http/Controllers/Public/PublicLinkRuntimeResolveController.php",
     "tests/Feature/PublicLinkPublicRouteRegistrationTest.php",
-    "tests/Unit/PublicLinkRuntimeResolveControllerContractTest.php"
+    "tests/Unit/PublicLinkRuntimeResolveControllerContractTest.php",
+    ".github/workflows/larena-package-ci.yml"
   ],
   "non_goals": [
     "runtime behavior change",
